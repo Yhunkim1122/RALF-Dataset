@@ -1,6 +1,6 @@
 # RALF Dataset
 
-Satellite imagery and simulated nadir camera observations for *Reliability-Based Fusion of DEM and Image Matching for Navigation under Image Degradation and Scene Changes*.
+Satellite imagery and simulated nadir camera observations for *Reliability-Based Fusion of DEM and Image Matching for Navigation under Image Degradation and Reference Image Mismatch*.
 
 This release contains **5,381 query images across nine scenarios**. Each scenario covers the first Monte Carlo repetition (`mc01`, MATLAB random seed 1000). The images were reconstructed from Sentinel-2A data at the simulated aircraft positions. Each frame covers 1,920 m × 1,920 m at 30 m per pixel.
 
